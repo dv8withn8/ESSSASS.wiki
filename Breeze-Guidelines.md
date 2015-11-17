@@ -28,6 +28,7 @@ Component driven development offers several benefits when reading and writing HT
 It helps to distinguish between the classes for the root of the component, descendant elements, and modifications. It keeps the specificity of selectors low. It helps to decouple presentation semantics from document semantics. You can think of components as custom elements that enclose specific semantics, styling, and behaviour.
 
 _**ComponentName**_
+
 The component's name must be written in camel case.
 ```
 .myComponent { /* … */ }
@@ -110,6 +111,7 @@ font-family: Helvetica Neue Light, Helvetica Neue, Helvetica, Arial;
 
 ###Performance
 **Specificity**
+
 Although in the name (cascading style sheets) cascading can introduce unnecessary performance overhead for applying styles.
 
 Take the following example:
