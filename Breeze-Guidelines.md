@@ -37,6 +37,7 @@ The component's name must be written in camel case.
 ```
 
 _**componentName--modifierName**_
+
 A component modifier is a class that modifies the presentation of the base component in some form. Modifier names must be written in camel case and be separated from the component name by two hyphens. The class should be included in the HTML in addition to the base component class.
 ```
 /* Primary button */
@@ -47,6 +48,7 @@ A component modifier is a class that modifies the presentation of the base compo
 ```
 
 _**componentName-descendantName**_
+
 A component descendant is a class that is attached to a descendant node of a component. It's responsible for applying presentation directly to the descendant on behalf of a particular component. Descendant names must be written in camel case.
 ```
 <article class="comment">
@@ -61,6 +63,7 @@ A component descendant is a class that is attached to a descendant node of a com
 ```
 
 _**componentName.is-stateOfComponent**_
+
 Use is-stateName for state-based modifications of components. The state name must be Camel case. Never style these classes directly; they should always be used as an adjoining class.
 JS can add/remove these classes. This means that the same state names can be used in multiple contexts, but every component must define its own styles for the state (as they are scoped to the component).
 ```
@@ -105,8 +108,8 @@ background-image: url(/img/you.jpg);
 font-family: Helvetica Neue Light, Helvetica Neue, Helvetica, Arial;
 ```
 
-Performance
-Specificity
+###Performance
+**Specificity**
 Although in the name (cascading style sheets) cascading can introduce unnecessary performance overhead for applying styles.
 
 Take the following example:
