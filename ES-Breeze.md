@@ -1,7 +1,11 @@
 #SASS Styleguide
 
 ##Philosophy
-Subscribing to a component-driven methodology allows us to step back and observe our application as a complex being made up of many parts. Brad Frost eloquently describes this practice through his metaphor of [Atomic Design](http://atomicdesign.bradfrost.com/chapter-2/).
+Subscribing to a component-driven or modular methodology allows us to step back and observe our application as a complex being made up of many parts. 
+
+**See:**
+* [SMACSS](https://smacss.com/)
+* [Atomic Design](http://atomicdesign.bradfrost.com/chapter-2/)
 
 ## Naming Conventions
 Naming conventions consist of structured class names and meaningful hyphens (i.e., not using hyphens merely to separate words). This is to help work around the current limits of applying CSS to the DOM (i.e., the lack of style encapsulation) and to better communicate the relationships between classes.
