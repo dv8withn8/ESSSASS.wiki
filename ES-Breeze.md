@@ -22,7 +22,7 @@ Nesting is useful but don't get crazy with it or it actually makes your code _ha
 *Never go more than 1 level deep.
 *Pseudo-classes are great candidates for nesting.
 
-[http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css](Read this post) for a great explanation of how to utilize nesting properly.
+[Read this post](http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css) for a great explanation of how to utilize nesting properly.
 
 
 ###Components
