@@ -15,6 +15,15 @@ JavaScript-specific classes reduce the risk that changing the structure or theme
 ```
 _Again, JavaScript-specific classes should not. be. styled._
 
+###Nesting
+Nesting is useful but don't get crazy with it or it actually makes your code _harder_ to read. Some good rules of thumb are:
+
+*Use sparingly.
+*Never go more than 1 level deep.
+*Pseudo-classes are great candidates for nesting.
+
+[http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css](Read this post) for a great explanation of how to utilize nesting properly.
+
 
 ###Components
 Syntax: `<componentName>[--modifierName|-descendantName]`
@@ -131,4 +140,6 @@ If we want to only style specific a elements inside .user-list we can give them 
 
 ###Reference: 
 * http://csswizardry.com/2014/03/naming-ui-components-in-oocss/
+* http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
 * http://sass-guidelin.es/
+* http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css
