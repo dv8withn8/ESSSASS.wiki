@@ -1,1 +1,1 @@
-![Slalom](https://dl-web.dropbox.com/get/img/slalom-logo-220x60.gif?_subject_uid=477428517&w=AACmub20Cf7B5sSUAN5YTvOp4CmrmkeOud8F94F3E3AWnQ&raw=1)
+![Slalom](https://www.dropbox.com/s/jf6bbdoamfeflhn/slalom-logo-220x60.gif)
