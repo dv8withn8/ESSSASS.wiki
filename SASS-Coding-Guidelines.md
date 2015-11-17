@@ -118,3 +118,9 @@ If we want to only style specific a elements inside .user-list we can give them 
   color: red;
 }
 ```
+
+***
+
+###Reference: 
+* http://csswizardry.com/2014/03/naming-ui-components-in-oocss/
+* http://sass-guidelin.es/
