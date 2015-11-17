@@ -143,3 +143,4 @@ If we want to only style specific a elements inside .user-list we can give them 
 * http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
 * http://sass-guidelin.es/
 * http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css
+* https://smacss.com/
