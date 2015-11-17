@@ -1,2 +1,3 @@
 Nathan Peters [nathan.peters@slalom.com]
-![Slalom](https://www.dropbox.com/s/jf6bbdoamfeflhn/slalom-logo-220x60.gif)
+
+![Slalom](http://www.slalom.com/sites/all/themes/slalom_bootstrap/images/logo-blue-left.png)
