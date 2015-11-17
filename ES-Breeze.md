@@ -18,9 +18,9 @@ _Again, JavaScript-specific classes should not. be. styled._
 ###Nesting
 Nesting is useful but don't get crazy with it or it actually makes your code _harder_ to read. Some good rules of thumb are:
 
-*Use sparingly.
-*Never go more than 1 level deep.
-*Pseudo-classes are great candidates for nesting.
+* Use sparingly.
+* Never go more than 1 level deep.
+* Pseudo-classes are great candidates for nesting.
 
 [Read this post](http://thesassway.com/intermediate/avoid-nested-selectors-for-more-modular-css) for a great explanation of how to utilize nesting properly.
 
